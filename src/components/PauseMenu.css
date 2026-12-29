@@ -1,0 +1,245 @@
+.pause-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    font-family: 'Orbitron', 'Rajdhani', monospace;
+}
+
+.pause-menu {
+    background: linear-gradient(135deg, rgba(10, 10, 30, 0.95), rgba(20, 10, 40, 0.95));
+    border: 2px solid #00ffff;
+    box-shadow:
+        0 0 30px rgba(0, 255, 255, 0.3),
+        inset 0 0 60px rgba(0, 255, 255, 0.1);
+    padding: 40px 50px;
+    min-width: 400px;
+    max-width: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pause-menu::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #ff00ff, #00ffff, transparent);
+    animation: border-flow 3s linear infinite;
+}
+
+@keyframes border-flow {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.pause-menu-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pause-title {
+    font-size: 2rem;
+    color: #00ffff;
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #00ffff;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+.pause-decoration {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ff00ff, transparent);
+    margin-top: 15px;
+}
+
+.pause-menu-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Resume Button */
+.menu-btn {
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    padding: 15px 30px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+    background: rgba(0, 255, 255, 0.2);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    transform: scale(1.02);
+}
+
+.menu-btn.primary {
+    background: linear-gradient(135deg, rgba(0, 255, 255, 0.2), rgba(255, 0, 255, 0.2));
+    border-color: #ff00ff;
+    color: #ff00ff;
+}
+
+.menu-btn.primary:hover {
+    background: linear-gradient(135deg, rgba(255, 0, 255, 0.3), rgba(0, 255, 255, 0.3));
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.6);
+}
+
+.btn-icon {
+    font-size: 1rem;
+}
+
+/* Section Titles */
+.menu-section {
+    border-top: 1px solid rgba(0, 255, 255, 0.2);
+    padding-top: 20px;
+}
+
+.section-title {
+    font-size: 0.85rem;
+    color: #666;
+    letter-spacing: 2px;
+    margin: 0 0 15px 0;
+}
+
+/* Toggle Buttons */
+.toggle-group {
+    display: flex;
+    gap: 15px;
+}
+
+.toggle-btn {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+    color: #666;
+    padding: 10px 15px;
+    font-family: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+    border-color: #00ffff;
+    color: #00ffff;
+    background: rgba(0, 255, 255, 0.1);
+}
+
+.toggle-btn:hover {
+    transform: translateY(-2px);
+}
+
+.toggle-status {
+    font-weight: bold;
+}
+
+/* Controls List */
+.controls-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.control-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.control-key {
+    background: rgba(0, 255, 255, 0.15);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    padding: 4px 10px;
+    font-size: 0.7rem;
+    color: #00ffff;
+    border-radius: 3px;
+}
+
+.control-desc {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+/* Quick Links */
+.quick-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.link-btn {
+    background: transparent;
+    border: 1px solid #ff00ff;
+    color: #ff00ff;
+    padding: 8px 16px;
+    font-family: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.link-btn:hover {
+    background: rgba(255, 0, 255, 0.2);
+    box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+}
+
+/* Footer */
+.pause-menu-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 0.75rem;
+    color: #444;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .pause-menu {
+        min-width: auto;
+        width: 90%;
+        padding: 30px 25px;
+    }
+
+    .pause-title {
+        font-size: 1.5rem;
+    }
+
+    .toggle-group {
+        flex-direction: column;
+    }
+}

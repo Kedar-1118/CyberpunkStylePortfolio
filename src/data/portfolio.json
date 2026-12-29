@@ -1,0 +1,321 @@
+{
+    "profile": {
+        "name": "Kedar Somnath Dhotre",
+        "role": "CS Undergraduate | Systems & Full-Stack Developer",
+        "bio": "B.Tech Computer Science and Engineering student at Walchand College of Engineering, Sangli (CGPA: 8.77/10.0). I build high-performance C++20 networking systems, distributed backend pipelines, security-hardened APIs, and AI-powered full-stack applications. Active open-source contributor with merged security fixes in Hoppscotch and Jenkins Plugin Modernizer Stats.",
+        "location": "Sangli, Maharashtra, India",
+        "avatar": "/avatar.png"
+    },
+    "education": [
+        {
+            "institution": "Walchand College of Engineering, Sangli",
+            "degree": "B.Tech in Computer Science and Engineering",
+            "period": "Aug 2023 - May 2027",
+            "gpa": "8.77/10.0",
+            "highlights": [
+                "Reliance Foundation Scholar",
+                "3-Star on CodeChef | 600+ DSA problems solved",
+                "Open-source security contributor (Hoppscotch, Jenkins)"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "C++20",
+            "category": "backend",
+            "level": 90,
+            "description": "Multithreading, non-blocking I/O with epoll, Qt 6, WinDivert, and CMake systems programming"
+        },
+        {
+            "name": "Node.js",
+            "category": "backend",
+            "level": 92,
+            "description": "Express.js REST APIs, Socket.IO WebSockets, Bull queues, and distributed backends"
+        },
+        {
+            "name": "Python",
+            "category": "backend",
+            "level": 90,
+            "description": "FastAPI services, ML inference pipelines, RL/optimization, and scripting"
+        },
+        {
+            "name": "PostgreSQL",
+            "category": "backend",
+            "level": 85,
+            "description": "Relational schema design, Prisma ORM, and RBAC persistence"
+        },
+        {
+            "name": "Redis",
+            "category": "backend",
+            "level": 84,
+            "description": "Async job queues, caching, and memory-optimized entity indexing"
+        },
+        {
+            "name": "MongoDB",
+            "category": "backend",
+            "level": 85,
+            "description": "Document data modeling with Mongoose for real-time full-stack platforms"
+        },
+        {
+            "name": "TypeScript",
+            "category": "frontend",
+            "level": 88,
+            "description": "Type-safe full-stack development across React, Express, and monorepos"
+        },
+        {
+            "name": "React",
+            "category": "frontend",
+            "level": 90,
+            "description": "Modern UIs with Vite, Tailwind CSS, Zustand, React Three Fiber, and Angular"
+        },
+        {
+            "name": "FastAPI",
+            "category": "ai",
+            "level": 84,
+            "description": "High-throughput ML model serving, RAG streaming, and hybrid search APIs"
+        },
+        {
+            "name": "PyTorch",
+            "category": "ai",
+            "level": 78,
+            "description": "Transformers, cross-encoder reranking, Qdrant, Neo4j, and Maskable PPO RL"
+        },
+        {
+            "name": "Docker",
+            "category": "devops",
+            "level": 85,
+            "description": "Containerization, AWS EC2 deployments, Nginx reverse proxy, and TLS termination"
+        },
+        {
+            "name": "Prometheus",
+            "category": "devops",
+            "level": 78,
+            "description": "Observability with Grafana, tail-latency profiling, and fault-injection monitoring"
+        }
+    ],
+    "projects": [
+        {
+            "id": "fluxgateway",
+            "title": "FluxGateway",
+            "description": "High-performance multithreaded API gateway and reverse proxy built from scratch in C++20 using a multi-reactor architecture with non-blocking I/O and epoll. Features TLS termination, JWT RBAC, token-bucket rate limiting, circuit breakers, trie-based routing, gRPC control plane, and Prometheus/Grafana monitoring.",
+            "tech": [
+                "C++20",
+                "epoll",
+                "gRPC",
+                "TLS",
+                "CMake",
+                "Prometheus",
+                "Grafana"
+            ],
+            "github": "https://github.com/Kedar-1118/FluxGateway",
+            "live": null,
+            "image": "/projects/fluxgateway.png",
+            "featured": true
+        },
+        {
+            "id": "knowledgeos",
+            "title": "KnowledgeOS",
+            "description": "Distributed document processing and retrieval engine with a 5-stage async pipeline, hybrid search, cross-encoder reranking, and streaming RAG chat. Cut Redis memory overhead 21.2× using 150-byte entity references and benchmarked 178.89 jobs/second over 500 jobs.",
+            "tech": [
+                "Node.js",
+                "FastAPI",
+                "Redis",
+                "PostgreSQL",
+                "Qdrant",
+                "Neo4j",
+                "React"
+            ],
+            "github": "https://github.com/Kedar-1118/KnowledgeOS",
+            "live": null,
+            "image": "/projects/knowledgeos.png",
+            "featured": true
+        },
+        {
+            "id": "openpulse",
+            "title": "OpenPulse",
+            "description": "Distributed repository analysis platform built by a 4-member team. Designed GitHub OAuth, JWT authentication, role-based access control with PostgreSQL persistence, and SHA-based repository fingerprinting to prevent redundant processing and LLM inference.",
+            "tech": [
+                "Node.js",
+                "PostgreSQL",
+                "GitHub OAuth",
+                "JWT",
+                "RBAC"
+            ],
+            "github": "https://github.com/Kedar-1118/RepoAnalyzer",
+            "live": null,
+            "image": "/projects/openpulse.png",
+            "featured": true
+        },
+        {
+            "id": "demo-api",
+            "title": "Demo-API",
+            "description": "Cloud-deployed mock API platform generating mock REST endpoints from JSON schemas with CRUD operations, isolated API namespaces, and rate limiting. Containerized on AWS EC2 with Docker, Nginx reverse proxy, HTTPS termination, and Prometheus/Grafana monitoring.",
+            "tech": [
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Docker",
+                "Nginx",
+                "AWS EC2"
+            ],
+            "github": "https://github.com/Kedar-1118/CC_ISE2",
+            "live": null,
+            "image": "/projects/demo-api.png",
+            "featured": false
+        },
+        {
+            "id": "sentinel",
+            "title": "Sentinel",
+            "description": "Windows live network traffic monitor built from scratch in C++20 with Qt 6 and WinDivert. Captures IPv4/IPv6 packets with process attribution, passive/reverse DNS parsing, domain bandwidth rankings, a 100K-row sortable packet table, and live search filtering.",
+            "tech": [
+                "C++20",
+                "Qt 6",
+                "WinDivert",
+                "CMake",
+                "DNS"
+            ],
+            "github": null,
+            "live": null,
+            "image": "/projects/sentinel.png",
+            "featured": true
+        },
+        {
+            "id": "multi-fleet-manager",
+            "title": "Multi-Fleet Manager",
+            "description": "Hybrid dynamic fleet dispatch and E-DVRPTW optimization engine combining Deep RL (Maskable PPO), bounded MCTS forward search, and Google OR-Tools CP-SAT with latency-budget fallback, served via FastAPI, Docker, and MLflow.",
+            "tech": [
+                "Python",
+                "PyTorch",
+                "FastAPI",
+                "OR-Tools",
+                "Docker",
+                "MLflow"
+            ],
+            "github": null,
+            "live": null,
+            "image": "/projects/multi-fleet.png",
+            "featured": false
+        },
+        {
+            "id": "ai-interview-simulator",
+            "title": "AI Interview Simulator",
+            "description": "AI-proctored adaptive interview platform featuring dual-agent interviewing and rubric evaluation (Claude, GPT, Gemini, Groq, Ollama), Whisper speech analytics, and real-time MediaPipe FaceMesh gaze/integrity monitoring over WebSockets.",
+            "tech": [
+                "React 19",
+                "TypeScript",
+                "Express",
+                "WebSockets",
+                "MediaPipe",
+                "SQLite"
+            ],
+            "github": null,
+            "live": null,
+            "image": "/projects/interview-sim.png",
+            "featured": false
+        },
+        {
+            "id": "carbon-twin-city",
+            "title": "Carbon Twin City",
+            "description": "Interactive 3D carbon footprint tracker and community city where skyscraper heights mirror emissions. Built with React Three Fiber, Express, MongoDB, and Google Gemini AI coaching with daily action logs and what-if simulations.",
+            "tech": [
+                "React 19",
+                "Three.js",
+                "Express",
+                "MongoDB",
+                "Gemini API"
+            ],
+            "github": null,
+            "live": null,
+            "image": "/projects/carbon-twin.png",
+            "featured": false
+        }
+    ],
+    "experience": [
+        {
+            "company": "Edunet Foundation",
+            "role": "AICTE Web Development Intern",
+            "period": "Six-Week Technical Internship",
+            "location": "Remote",
+            "description": "Developed a real-time collaborative web app with React, Node.js, Express.js, MongoDB and Socket.IO; contributed REST APIs, database integration, API testing and debugging; presented the completed solution to industry experts.",
+            "highlights": [
+                "React",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Socket.IO"
+            ]
+        },
+        {
+            "company": "Hoppscotch",
+            "role": "Open Source Contributor (PR #6916)",
+            "period": "Merged into next",
+            "location": "Open Source",
+            "description": "Fixed a broken access control flaw in a GraphQL export query that could expose another team's collection data, including headers and authentication details. Added a team-ownership check in the service layer with regression tests.",
+            "highlights": [
+                "GraphQL",
+                "Access Control",
+                "Security",
+                "Regression Tests"
+            ]
+        },
+        {
+            "company": "Jenkins Plugin Modernizer",
+            "role": "Open Source Contributor (PR #245)",
+            "period": "Security & UX",
+            "location": "Open Source",
+            "description": "Hardened CSV export against formula injection by neutralizing formula-leading characters, with tests. Added URL-synced search, filtering, sorting, table pagination and chart click-through navigation.",
+            "highlights": [
+                "CSV Injection Hardening",
+                "Security",
+                "UX",
+                "Testing"
+            ]
+        }
+    ],
+    "achievements": [
+        {
+            "title": "3-Star CodeChef & 600+ DSA",
+            "description": "Achieved a 3-Star rating on CodeChef and solved 600+ Data Structures and Algorithms problems across coding platforms including LeetCode.",
+            "date": "Competitive Programming",
+            "icon": "code"
+        },
+        {
+            "title": "Reliance Foundation Scholar",
+            "description": "Awarded the merit-based Reliance Foundation Undergraduate Scholarship for academic excellence in Computer Science.",
+            "date": "Merit Scholarship",
+            "icon": "star"
+        },
+        {
+            "title": "Google Cloud Arcade",
+            "description": "Earned skill badges through hands-on Google Cloud Arcade labs covering cloud infrastructure and deployment.",
+            "date": "Cloud Labs",
+            "icon": "trophy"
+        },
+        {
+            "title": "Open Source Security Fixes",
+            "description": "Merged security fixes in Hoppscotch (PR #6916 broken access control) and Jenkins Plugin Modernizer Stats (PR #245 CSV injection hardening).",
+            "date": "Open Source",
+            "icon": "code"
+        }
+    ],
+    "certifications": [
+        {
+            "name": "Google Cloud Arcade Skill Badges",
+            "issuer": "Google Cloud",
+            "date": "Hands-on Cloud Labs"
+        },
+        {
+            "name": "Reliance Foundation Undergraduate Scholarship",
+            "issuer": "Reliance Foundation",
+            "date": "Merit-based"
+        }
+    ],
+    "contact": {
+        "email": "kedardhotre23@gmail.com",
+        "phone": "+91 7558770101",
+        "github": "https://github.com/Kedar-1118",
+        "linkedin": "https://linkedin.com/in/kedar-dhotre-1b3802265/",
+        "leetcode": "https://leetcode.com/u/Kedar_23/",
+        "resume": "/resume.pdf"
+    }
+}
